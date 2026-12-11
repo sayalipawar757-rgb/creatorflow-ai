@@ -307,7 +307,7 @@ Install the following tools:
 ### Step 1: Clone Repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/sayalipawar757-rgb/creatorflow-ai.git
 ```
 
 ```bash
@@ -323,33 +323,24 @@ cd backend
 Create a virtual environment:
 
 ```bash
-python3 -m venv venv
+python3 -m venv backend/venv
 ```
 
 Activate it:
 
 ```bash
-source venv/bin/activate
+source backend/venv/bin/activate
 ```
 
 Install dependencies:
 
 ```bash
 pip install -r requirements.txt
-```
-
-Configure your Gemini API key using an environment variable.
-
-Example:
-
-```bash
-export GEMINI_API_KEY="your_api_key"
-```
 
 Start the FastAPI server using the actual application entry point:
 
 ```bash
-uvicorn main:app --reload
+python -m uvicorn app.main:app --reload
 ```
 
 ### Step 3: Frontend Setup
@@ -363,7 +354,7 @@ cd frontend
 Install dependencies:
 
 ```bash
-npm install
+npm install fastapi uvicorn sqlalchemy python-dotenv
 ```
 
 Start the React application:
@@ -383,23 +374,7 @@ sudo docker compose up --build
 Check running containers:
 
 ```bash
-sudo docker ps
-```
-
-*Note: Update commands and configuration according to the actual project files.*
-
----
-
-## 🔐 Security Considerations
-
-- Keep API keys confidential.
-- Never upload `.env` files containing secrets to GitHub.
-- Use environment variables for sensitive configurations.
-- Configure appropriate Docker permissions.
-- Restrict AWS EC2 security group access.
-- Use HTTPS for secure application communication.
-
----
+sudo docker ps -a
 
 ## 🚀 Future Enhancements
 
@@ -448,7 +423,7 @@ Backend Container
 
 Verification Command:
 
-sudo docker ps
+sudo docker ps -a
 
 Key Achievement: Frontend and backend Docker containers successfully executed in the local environment.
 
