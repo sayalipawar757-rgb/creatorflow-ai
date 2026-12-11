@@ -50,7 +50,7 @@ Docker is used for containerization, Jenkins for CI/CD automation, and AWS EC2 f
 
 ---
 
-## 🏗️ System Architecture
+## System Architecture
 
 The application follows a client-server architecture.
 
@@ -84,7 +84,7 @@ The application follows a client-server architecture.
 
 ---
 
-## 🤖 AI Integration
+## AI Integration
 
 CreatorFlow AI integrates Google Gemini AI to generate intelligent content suggestions.
 
@@ -120,7 +120,7 @@ FRONTEND DISPLAY
 
 ---
 
-## 🐳 Docker Containerization
+## Docker Containerization
 
 Docker is used to package the frontend and backend applications into independent containers.
 
@@ -151,7 +151,7 @@ sudo docker ps
 
 ---
 
-## ⚙️ Jenkins CI/CD Pipeline
+## Jenkins CI/CD Pipeline
 
 Jenkins automates the application's build and integration workflow.
 
@@ -189,7 +189,7 @@ Jenkins automates the application's build and integration workflow.
 
 ---
 
-## ☁️ AWS Cloud Deployment
+## AWS Cloud Deployment
 
 Amazon Web Services (AWS) provides the target cloud infrastructure for hosting CreatorFlow AI.
 
@@ -226,7 +226,7 @@ Amazon Web Services (AWS) provides the target cloud infrastructure for hosting C
 
 ---
 
-## 💻 Installation and Setup
+## Installation and Setup
 
 ### Prerequisites
 
@@ -311,7 +311,7 @@ Check running containers:
 ```bash
 sudo docker ps -a
 
-## 🚀 Future Enhancements
+## Future Enhancements
 
 - User authentication and authorization.
 - Content calendar management.
@@ -324,7 +324,7 @@ sudo docker ps -a
 
 ---
 
-## 🎯 Project Highlights
+## Project Highlights
 
 | Component            | Implementation   |
 | -------------------- | ---------------- |
@@ -338,8 +338,7 @@ sudo docker ps -a
 
 ---
 
-##
-5. DOCKER CONTAINERIZATION
+## 5. DOCKER CONTAINERIZATION
 
 Docker is used to package the frontend and backend applications into independent containers.
 
@@ -362,7 +361,7 @@ sudo docker ps -a
 
 Key Achievement: Frontend and backend Docker containers successfully executed in the local environment.
 
-6. JENKINS CI/CD PIPELINE
+## 6. JENKINS CI/CD PIPELINE
 
 Jenkins automates the application's build and integration workflow.
 
@@ -392,7 +391,7 @@ PIPELINE SUCCESS
 
 Key Achievement: JENKINS CI/CD PIPELINE EXECUTED SUCCESSFULLY.
 
-7. AWS CLOUD DEPLOYMENT
+ ## 7. AWS CLOUD DEPLOYMENT
 
 Amazon Web Services (AWS) provides the cloud infrastructure for hosting CreatorFlow AI.
 
@@ -418,7 +417,7 @@ CREATORFLOW AI APPLICATION
 
 Key Objective: Deploy the containerized application on AWS EC2 and make it accessible through a secure cloud environment.
 
-8. FINAL PROJECT HIGHLIGHTS
+## 8. FINAL PROJECT HIGHLIGHTS
 Component	Key Achievement
 Frontend	React Application
 Backend	FastAPI REST APIs
@@ -427,7 +426,7 @@ Version Control	GitHub Integration
 Containerization	Docker
 Automation	Jenkins CI/CD
 Cloud Computing	AWS EC2 Deployment
-9. CONCLUSION
+## 9. CONCLUSION
 
 CreatorFlow AI demonstrates the practical integration of Artificial Intelligence, Full Stack Development, Docker Containerization, CI/CD Automation and Cloud Computing.
 
