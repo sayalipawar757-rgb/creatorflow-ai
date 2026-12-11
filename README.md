@@ -1,5 +1,5 @@
 
-# 🚀 CreatorFlow AI
+# CreatorFlow AI
 
 ### AI-Powered Content Planning Assistant
 
@@ -11,7 +11,7 @@ The application takes user requirements such as topic, social media platform, ta
 
 ---
 
-## 📌 Project Overview
+## Project Overview
 
 CreatorFlow AI integrates Artificial Intelligence, Full Stack Development, and DevOps technologies to provide an intelligent content generation platform.
 
@@ -21,7 +21,7 @@ Docker is used for containerization, Jenkins for CI/CD automation, and AWS EC2 f
 
 ---
 
-## ✨ Key Features
+##  Key Features
 
 - **AI Content Generation:** Generates creative content ideas using Google Gemini AI.
 - **Platform Selection:** Supports platform-specific content planning.
@@ -311,7 +311,7 @@ Check running containers:
 ```bash
 sudo docker ps -a
 
-## Future Enhancements
+### Future Enhancements
 
 - User authentication and authorization.
 - Content calendar management.
